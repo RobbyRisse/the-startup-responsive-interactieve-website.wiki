@@ -12,6 +12,24 @@ het gaat hier om dat het design makkelijk te gebruiken is op een klein scherm zo
 ![image_67108865](https://github.com/RobbyRisse/the-startup-responsive-interactieve-website/assets/73262434/150bc929-2aaa-46cc-b890-b96093ed22c1)
 # Bouwen
 Netjes en schone HTML is belangrijk voor de website. Het maakt mijn code leesbaar. Het helpt zoekmachines de inhoud te begrijpen, waardoor de website beter wordt gevonden oftwel SEO's. Schone code zorgt voor snellere laadtijden en een positieve gebruikerservaring. Het maakt ook responsief ontwerp makkelijker en verbetert de bruikbaarheid voor mensen met beperkingen. Daarom vind ik het van belang dat mijn HTML aan deze criteria voldoet.
+## Mobile First
+In mijn CSS-code heb ik media queries toegepast om de stijl aan te passen op verschillende schermgroottes, met een focus op schermen met een maximale breedte van 600 pixels. Hier is een korte uitleg:
+`@media (max-width: 600px) {
+    /* CSS-regels binnen deze media query worden toegepast bij schermgroottes tot 600 pixels breedte */
+}
+`
+Aanpassen voor kleine schermen:
+`.link {
+    font-size: 10px;
+}
+`
+Hier wordt de tekstgrootte van de elementen met de class .link aangepast naar 10 pixels wanneer het scherm smaller is dan 600 pixels.
+Aanpassingen voor h1 op Kleine Schermen:
+`h1 {
+    font-size: 10px; /* Je kunt deze waarde aanpassen naar behoefte */
+}
+`
+
 
 # Integreren
 Ik heb de website online gezet via github pages. 
