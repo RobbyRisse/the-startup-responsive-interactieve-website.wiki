@@ -10,6 +10,11 @@ het gaat hier om dat het design makkelijk te gebruiken is op een klein scherm zo
 ![image_67189249](https://github.com/RobbyRisse/the-startup-responsive-interactieve-website/assets/73262434/04a7a881-1031-4c29-9992-a15681b00706)
 ### Breakdown: 
 ![image_67108865](https://github.com/RobbyRisse/the-startup-responsive-interactieve-website/assets/73262434/150bc929-2aaa-46cc-b890-b96093ed22c1)
+### De perfecte wiki
+Wij moesten als groep een perfecte wiki designen in ons design kwamen we tot de conclusie dat het goed zou zijn om een project per week bij te houden met in die weken de development lifecycle per week. 
+dit is het design:
+![image_67128577](https://github.com/RobbyRisse/the-startup-responsive-interactieve-website/assets/73262434/07ac0400-faa4-4d8f-bf09-89ffea5503ec)
+
 # Bouwen
 Netjes en schone HTML is belangrijk voor de website. Het maakt mijn code leesbaar. Het helpt zoekmachines de inhoud te begrijpen, waardoor de website beter wordt gevonden oftwel SEO's. Schone code zorgt voor snellere laadtijden en een positieve gebruikerservaring. Het maakt ook responsief ontwerp makkelijker en verbetert de bruikbaarheid voor mensen met beperkingen. Daarom vind ik het van belang dat mijn HTML aan deze criteria voldoet.
 ## Mobile First
