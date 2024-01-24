@@ -30,6 +30,18 @@ Aanpassingen voor h1 op Kleine Schermen:
     font-size: 10px; /* Je kunt deze waarde aanpassen naar behoefte */
 }
 `
+Aanpassingen voor grid-container op Kleine Schermen:|
+`.grid-container {
+    grid-template-columns: 1fr;
+}
+`
+Kortom, deze media query past de opmaak van mijn pagina aan om deze beter leesbaar en bruikbaar te maken op kleinere schermen, zoals die vaak voorkomen op telefoons en tablets.
+
+
+
+
+
+
 
 
 # Integreren
