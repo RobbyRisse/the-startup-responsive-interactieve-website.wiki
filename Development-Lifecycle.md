@@ -14,6 +14,7 @@ het gaat hier om dat het design makkelijk te gebruiken is op een klein scherm zo
 Netjes en schone HTML is belangrijk voor de website. Het maakt mijn code leesbaar. Het helpt zoekmachines de inhoud te begrijpen, waardoor de website beter wordt gevonden oftwel SEO's. Schone code zorgt voor snellere laadtijden en een positieve gebruikerservaring. Het maakt ook responsief ontwerp makkelijker en verbetert de bruikbaarheid voor mensen met beperkingen. Daarom vind ik het van belang dat mijn HTML aan deze criteria voldoet.
 ## Mobile First
 In mijn CSS-code heb ik media queries toegepast om de stijl aan te passen op verschillende schermgroottes, met een focus op schermen met een maximale breedte van 600 pixels. Hier is een korte uitleg:
+
 `@media (max-width: 600px) {
     /* CSS-regels binnen deze media query worden toegepast bij schermgroottes tot 600 pixels breedte */
 }
