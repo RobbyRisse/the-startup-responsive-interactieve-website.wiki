@@ -47,3 +47,18 @@ In mijn CSS-code heb ik media queries toegepast om de stijl aan te passen op ver
 # Integreren
 Ik heb de website online gezet via github pages. 
 # Testen
+## Issues
+Viktor heeft een issue bij mij geopend over de Javascript code in mijn HTML: 
+  `<button onclick="myFunction()" class="dropbtn">Sort By</button>
+            <div id="myDropdown" class="dropdown-content">`
+Deze issue heb ik gesloten, ik had deze JS niet nodig dus het is verwijderd.
+
+Viktor had ook een issue aangemaakt over mijn live link, de website stond nog niet online
+Ook dit heb ik aangepast en de website online gezet en de issue gesloten. 
+
+Riley had een issue geopend over inline coding,
+dit heb ik ook aangepast en de issue gesloten.
+
+
+
+
