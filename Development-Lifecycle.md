@@ -19,23 +19,23 @@ In mijn CSS-code heb ik media queries toegepast om de stijl aan te passen op ver
     /* CSS-regels binnen deze media query worden toegepast bij schermgroottes tot 600 pixels breedte */
 }
 `
-Aanpassen voor kleine schermen:
+  Aanpassen voor kleine schermen:
 `.link {
     font-size: 10px;
 }
 `
-Hier wordt de tekstgrootte van de elementen met de class .link aangepast naar 10 pixels wanneer het scherm smaller is dan 600 pixels.
-Aanpassingen voor h1 op Kleine Schermen:
-`h1 {
+  Hier wordt de tekstgrootte van de elementen met de class .link aangepast naar 10 pixels wanneer het scherm smaller is dan 600 pixels.
+  Aanpassingen voor h1 op Kleine Schermen:
+  `h1 {
     font-size: 10px; /* Je kunt deze waarde aanpassen naar behoefte */
 }
 `
-Aanpassingen voor grid-container op Kleine Schermen:|
+  Aanpassingen voor grid-container op Kleine Schermen:|
 `.grid-container {
     grid-template-columns: 1fr;
 }
 `
-Kortom, deze media query past de opmaak van mijn pagina aan om deze beter leesbaar en bruikbaar te maken op kleinere schermen, zoals die vaak voorkomen op telefoons en tablets.
+  Kortom, deze media query past de opmaak van mijn pagina aan om deze beter leesbaar en bruikbaar te maken op kleinere schermen, zoals die vaak voorkomen op telefoons en tablets.
 
 
 
