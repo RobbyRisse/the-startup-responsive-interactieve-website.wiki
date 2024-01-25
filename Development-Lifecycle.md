@@ -1,38 +1,32 @@
 # Analyseren: 
+## Client briefing/debriefing
 
-Samenvatting Backbase Bespreking
-
-Contactgegevens
-
-Naam: Emiel Loonen
-E-mail: emiel@backbase.com
-Aanvraagdatum: 8-01-2024
-Terugkoppelingsdatum: 25-01-2024
-
-Achtergrond
+**Achtergrond**
 
 Backbase is gestart in 2003, heeft wereldwijd meer dan 2300 werknemers met 70 verschillende nationaliteiten. De hoofdkantoren bevinden zich in Amsterdam en Atlanta. Backbase is gespecialiseerd in digitale bankoplossingen en ervaringsplatforms voor financiële instellingen. Het platform omvat functies zoals online bankieren, mobiel bankieren en klantportalen. Backbase werkt samen met internationale banken zoals HSBS, RAIFFEISEN, Deutsche Bank en Rabobank.
 
-Opdracht
+**Opdracht**
 
 Maak een eenvoudig overzicht van alle accelerators (opslagplaatsen op GitHub) die Backbase heeft. Het doel is om bedrijven of gebruikers in staat te stellen gemakkelijk naar accelerators te zoeken. Volg het ontwerp, maar voel je vrij om het te verbeteren.
 
-Aanleiding
+**Aanleiding**
 
 Backbase wil een bijgewerkt overzicht van alle beschikbare accelerators op hun officiële website tonen. Dit komt voort uit de noodzaak om verouderde bestanden op GitHub aan te pakken die niet langer in gebruik zijn.
 
-Doel
+**Doel**
 
 Door een actueel overzicht te bieden, wil Backbase duidelijkheid en toegankelijkheid bieden, zodat gebruikers gemakkelijk relevante accelerators kunnen vinden.
 
-Oplevering
+**Oplevering**
 
 Ontwikkel en lever een accelerator portal zoals beschreven in het ontwerp. Indien nodig, verbeter aspecten van het ontwerp.
 
-Gebruikers
+**Gebruikers**
 
 De Accelerator Portal is bedoeld voor bedrijven en individuen die geïnteresseerd zijn in meer informatie of voorbeelden van de apps en diensten die Backbase aanbiedt.
-De opdracht is om een eenvoudig overzicht te maken van alle accelerators die Backbase heeft. Het doel van dit overzicht is om bedrijven of individuele gebruikers in staat te stellen gemakkelijk naar accelerators te zoeken. Dit overzicht moet worden geïntegreerd in de officiële website van Backbase en dient als een bijgewerkte vervanging voor verouderde bestanden op GitHub die niet langer in gebruik zijn. De uiteindelijke oplevering moet een Accelerator Portal zijn, volgens het beschreven ontwerp, en indien nodig moeten aspecten van het ontwerp worden verbeterd. Het is belangrijker
+
+De opdracht is om een eenvoudig overzicht te maken van alle accelerators die Backbase heeft. Het doel van dit overzicht is om bedrijven of individuele gebruikers in staat te stellen gemakkelijk naar accelerators te zoeken. Dit overzicht moet worden geïntegreerd in de officiële website van Backbase en dient als een bijgewerkte vervanging voor verouderde bestanden op GitHub die niet langer in gebruik zijn. De uiteindelijke oplevering moet een Accelerator Portal zijn, volgens het beschreven ontwerp, en indien nodig moeten aspecten van het ontwerp worden verbeterd.
+
 # Designen: 
 Bij mijn design moet ik vooral denken aan mobile first.
 het gaat hier om dat het design makkelijk te gebruiken is op een klein scherm zoals tablet of smartphone.
