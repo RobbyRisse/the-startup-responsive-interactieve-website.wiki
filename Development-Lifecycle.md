@@ -44,28 +44,53 @@ dit is het design:
 
 # Bouwen
 Netjes en schone HTML is belangrijk voor de website. Het maakt mijn code leesbaar. Het helpt zoekmachines de inhoud te begrijpen, waardoor de website beter wordt gevonden oftwel SEO's. Schone code zorgt voor snellere laadtijden en een positieve gebruikerservaring. Het maakt ook responsief ontwerp makkelijker en verbetert de bruikbaarheid voor mensen met beperkingen. Daarom vind ik het van belang dat mijn HTML aan deze criteria voldoet.
-## Mobile First
-In mijn CSS-code heb ik media queries toegepast om de stijl aan te passen op verschillende schermgroottes, met een focus op schermen met een maximale breedte van 600 pixels. Hier is een korte uitleg:
 
-`@media (max-width: 600px) {
-    /* CSS-regels binnen deze media query worden toegepast bij schermgroottes tot 600 pixels breedte */
-}
-`
-  Aanpassen voor kleine schermen:
-`.link {
-    font-size: 10px;
-}
-`
-  Hier wordt de tekstgrootte van de elementen met de class .link aangepast naar 10 pixels wanneer het scherm smaller is dan 600 pixels.
-  Aanpassingen voor h1 op Kleine Schermen:
-  `h1 {
-    font-size: 10px; /* Je kunt deze waarde aanpassen naar behoefte */
-}
-`
-  Aanpassingen voor grid-container op Kleine Schermen:|
-`.grid-container {
-    grid-template-columns: 1fr;
-}
+## Mobile First
+In mijn CSS-code heb ik media queries toegepast om de stijl aan te passen op verschillende schermgroottes, met een focus op schermen met een maximale breedte van 767 pixels. 
+
+ `.nav>.nav-btn {`
+        `display: inline-block;`
+        `position: absolute;`
+        `right: 0px;`
+        `top: 50%;`
+        `transform: translate(0, -50%);`
+    `}`
+
+    
+    `.nav>.nav-btn>label>span {`
+        `display: block;`
+        `width: 25px;`
+        `height: 3px;`
+        `margin-bottom: 5px;`
+        `background-color: #2660ff;`
+        `border-radius: 10px;`
+    `}`
+
+    `.nav>.header-right .navigation {`
+        `position: absolute;`
+        `display: block;`
+        `width: 100%;`
+        `background-color: #f3f7fa;`
+        `height: 0px;`
+        `overflow-y: hidden;`
+        `top: 46px;`
+        `padding: 0;`
+        `left: 0px;`
+
+hier een voorbeeld van hoe ik Media queries heb toegevoegd om een drop down menu te maken van de header-links zodra het scherm kleiner wordt dan 767 pixels.
+
+## Interactie
+
+De interactie die ik heb gemaakt is een drop-down menu dat pas zichtbaar wordt wanneer het scherm kleiner wordt dan 767 pixels.
+`<div class="nav-btn">
+                    <label for="nav-check">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </label>
+                </div>`
+het begon met deze HTML, zoals hier te zien is heb ik 3 <span>'s gebruikt en die gestyled in style.css vervolgens de bovenstaande media queries toegevoegd om er een responsive drop down menu van te maken.
+
 `
   Kortom, deze media query past de opmaak van mijn pagina aan om deze beter leesbaar en bruikbaar te maken op kleinere schermen, zoals die vaak voorkomen op telefoons en tablets.
 
