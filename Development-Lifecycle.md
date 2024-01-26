@@ -38,7 +38,7 @@ het gaat hier om dat het design makkelijk te gebruiken is op een klein scherm zo
 ### Breakdown: 
 ![image_67108865](https://github.com/RobbyRisse/the-startup-responsive-interactieve-website/assets/73262434/150bc929-2aaa-46cc-b890-b96093ed22c1)
 ### De perfecte wiki
-Wij moesten als groep een perfecte wiki designen in ons design kwamen we tot de conclusie dat het goed zou zijn om een project per week bij te houden met in die weken de development lifecycle per week. 
+Wij moesten als groep een perfecte wiki designen in ons design kwamen we tot de conclusie dat het goed zou zijn om een project per week bij te houden met in die weken de development lifecycle per week ipv van alles los in de DLC. 
 dit is het design:
 ![image_67128577](https://github.com/RobbyRisse/the-startup-responsive-interactieve-website/assets/73262434/07ac0400-faa4-4d8f-bf09-89ffea5503ec)
 
